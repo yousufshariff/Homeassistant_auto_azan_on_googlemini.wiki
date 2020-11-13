@@ -1,0 +1,1 @@
+Welcome to the Homeassistant_auto_azan_on_googlemini wiki!
